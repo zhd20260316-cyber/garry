@@ -15,3 +15,8 @@
 
 - `Class03_Homework.ipynb` — 5 道习题作答（重建年度收益、累计收益曲线、回撤图、月度分布、月份箱线图），含运行输出
 - `images/Cumulative_return.pdf` / `images/Drawdown.pdf` / `images/Monthly_return_hist_kde.pdf` / `images/Monthly_return_boxplot.pdf` — 习题 2–5 的作图结果
+
+## Class 4 · 描述性统计
+
+- `Class04_Homework.ipynb` — 7 道习题作答（日收益重建年度收益、算术/几何收益、标准差口径、十分位数、月度方差与波动率、偏度峰度与肥尾、60 日滚动波动率），含运行输出
+- `images/Monthly_volatility.pdf` / `images/Rolling_volatility.pdf` — 习题 5、7 的作图结果
