@@ -1,0 +1,5 @@
+datasets/alfred_raw/
+datasets/Marketret_mon_stock2025.csv
+datasets/reg_data.csv
+__pycache__/
+.ipynb_checkpoints/
