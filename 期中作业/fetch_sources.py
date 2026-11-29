@@ -18,6 +18,7 @@ BASE = Path(__file__).resolve().parent
 DATA = BASE / "datasets"
 COURSE = "https://gitee.com/beta-alpha/python-and-data-analysis/raw/137a520478c1241894a957dce9fdf4759715531d/datasets/Marketret_mon_stock2025.csv"
 SERIES = "DCOILBRENTEU"
+COURSE_SHA256 = "10e28206879c56694ae39a7ba4aff5e392eaac8f5a9ba3c040edf1c145cb0aaf"
 
 
 def download(url, path, required_header):
@@ -76,7 +77,10 @@ def load_vintage(row):
 
 def main():
     calendar = pd.read_csv(DATA / "forecast_calendar.csv", dtype=str)
-    download(COURSE, DATA / "Marketret_mon_stock2025.csv", b'"MarketR"')
+    market_file = DATA / "Marketret_mon_stock2025.csv"
+    download(COURSE, market_file, b'"MarketR"')
+    if hashlib.sha256(market_file.read_bytes()).hexdigest() != COURSE_SHA256:
+        raise ValueError("市场收益率文件与指定课程版本的 SHA256 不一致。")
     with ThreadPoolExecutor(max_workers=5) as pool:
         records = list(pool.map(load_vintage, calendar.itertuples(index=False)))
     manifest = pd.DataFrame(records)
