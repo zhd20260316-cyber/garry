@@ -20,3 +20,11 @@
 
 - `Class04_Homework.ipynb` — 7 道习题作答（日收益重建年度收益、算术/几何收益、标准差口径、十分位数、月度方差与波动率、偏度峰度与肥尾、60 日滚动波动率），含运行输出
 - `images/Monthly_volatility.pdf` / `images/Rolling_volatility.pdf` — 习题 5、7 的作图结果
+
+## Class 5 · 用 PPI 预测中国股市超额收益率
+
+- `Class05_Homework.ipynb` — 把课堂 CPI 换成 PPI 复现全部代码（10 项任务），含运行输出
+- `datasets/Marketret_mon_stock2025.csv` — 月度市场收益（1991-01 – 2025-12）
+- `datasets/ppi.csv` — PPI 月度同比（1996-10 起）
+- `datasets/inflation.csv` — CPI 月度同比（仅用于与课堂结果的对照）
+- `images/Class05_returns_vs_ppi.pdf` / `Class05_fitted_return.pdf` / `Class05_quarterly_ppi.pdf` — 任务 2/6/7 的作图结果
