@@ -28,3 +28,19 @@
 - `datasets/ppi.csv` — PPI 月度同比（1996-10 起）
 - `datasets/inflation.csv` — CPI 月度同比（仅用于与课堂结果的对照）
 - `images/Class05_returns_vs_ppi.pdf` / `Class05_fitted_return.pdf` / `Class05_quarterly_ppi.pdf` — 任务 2/6/7 的作图结果
+
+## Class 6 · 用价格比预测收益率（复现课堂）
+
+- `Class06_Homework.ipynb` — 复现课堂 `Class 06 Predict Return (Price Ratio)`：P/E、P/D、P/B 指标构造与预测回归（26 个代码格全部本地重跑）
+- `datasets/Price_bookvalue_mon2025.csv` / `Price_dividend_mon2025.csv` / `Price_earnings_mon2025.csv` — 价格比数据
+
+## Class 7 · 用波动率预测收益率（复现课堂）
+
+- `Class07_Homework.ipynb` — 复现课堂 `Class 07 Predict Return (Volatility)`：已实现波动率、HAC 回归、GARCH(1,1)-in-Mean（32 个代码格）
+- `datasets/Marketret_day_stock2025.xlsx` — 日度市场收益（计算 RV 用）
+- 说明：课堂讲义的「换手率」小节需要 `Turnover_mon2025.csv`，课程仓库未提供该文件，本作业暂未包含该小节
+
+## Class 9 · 排序组合与短期反转（复现课堂）
+
+- `Class09_Homework.ipynb` — 复现课堂 `Class 09 Portfolio`：个股月度数据整理、十分位排序组合、多空组合与回测（33 个代码格，7 张图）
+- 数据说明：课程未提供 `TRD_Mnth199012-202512.csv`，改用课程仓库的 `cross_section2023.csv`（1990-12 – 2023-12）替代，样本截至 2023-12；该文件约 75 MB，不入库，运行 `python fetch_cross_section.py` 下载
