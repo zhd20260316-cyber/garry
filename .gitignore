@@ -1,2 +1,3 @@
-# 大体积课程数据不入库（Class 9 使用，约 75 MB）
+# 大体积课程数据不入库（Class 9 使用）
+datasets/TRD_Mnth199012-202512.csv
 datasets/cross_section2023.csv

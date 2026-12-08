@@ -34,13 +34,13 @@
 - `Class06_Homework.ipynb` — 复现课堂 `Class 06 Predict Return (Price Ratio)`：P/E、P/D、P/B 指标构造与预测回归（26 个代码格全部本地重跑）
 - `datasets/Price_bookvalue_mon2025.csv` / `Price_dividend_mon2025.csv` / `Price_earnings_mon2025.csv` — 价格比数据
 
-## Class 7 · 用波动率预测收益率（复现课堂）
+## Class 7 · 用波动率预测收益率（复现课堂，完整）
 
-- `Class07_Homework.ipynb` — 复现课堂 `Class 07 Predict Return (Volatility)`：已实现波动率、HAC 回归、GARCH(1,1)-in-Mean（32 个代码格）
+- `Class07_Homework.ipynb` — 复现课堂 `Class 07 Predict Return (Volatility)`：已实现波动率、HAC 回归、GARCH(1,1)-in-Mean、换手率小节（全部 58 个 cell）
 - `datasets/Marketret_day_stock2025.xlsx` — 日度市场收益（计算 RV 用）
-- 说明：课堂讲义的「换手率」小节需要 `Turnover_mon2025.csv`，课程仓库未提供该文件，本作业暂未包含该小节
+- `datasets/Turnover_mon2025.csv` — 月度市场换手率（课程未单独下发，由 `make_turnover.py` 从 TRD 月度数据重建：Σ月成交股数 ÷ Σ流通股数，421 个月）
 
-## Class 9 · 排序组合与短期反转（复现课堂）
+## Class 9 · 排序组合与短期反转（复现课堂，完整）
 
-- `Class09_Homework.ipynb` — 复现课堂 `Class 09 Portfolio`：个股月度数据整理、十分位排序组合、多空组合与回测（33 个代码格，7 张图）
-- 数据说明：课程未提供 `TRD_Mnth199012-202512.csv`，改用课程仓库的 `cross_section2023.csv`（1990-12 – 2023-12）替代，样本截至 2023-12；该文件约 75 MB，不入库，运行 `python fetch_cross_section.py` 下载
+- `Class09_Homework.ipynb` — 复现课堂 `Class 09 Portfolio`：个股月度数据整理、十分位排序组合、多空组合与回测（全部 48 个 cell，含 7 张图）
+- 数据说明：使用课程下发的 `TRD_Mnth199012-202512.csv`（个股月度数据，1990-12 至 2025-12，903,519 条），样本与课堂一致；该文件约 140 MB，不入库（`.gitignore`），运行前请将其放入 `datasets/`
