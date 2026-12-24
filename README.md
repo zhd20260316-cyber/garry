@@ -44,3 +44,28 @@
 
 - `Class09_Homework.ipynb` — 复现课堂 `Class 09 Portfolio`：个股月度数据整理、十分位排序组合、多空组合与回测（全部 48 个 cell，含 7 张图）
 - 数据说明：使用课程下发的 `TRD_Mnth199012-202512.csv`（个股月度数据，1990-12 至 2025-12，903,519 条），样本与课堂一致；该文件约 140 MB，不入库（`.gitignore`），运行前请将其放入 `datasets/`
+
+## Class 10 · CAPM、滚动 Beta 与 Fama–MacBeth 检验（复现课堂）
+
+- `Class10_Homework.ipynb` — 60 个月滚动 OLS 估计个股 beta、Fama–MacBeth 检验、beta 组合绩效（35 个代码格全部本地重跑）
+- 说明：课堂「方法2 多进程（fork）」在 Windows 不可用，已跳过该演示；主结果用课堂一致的方法 1（逐股票滚动 OLS）；Numba 单元因未装 numba 自动跳过
+
+## Class 11 · 规模效应与组合检验（复现课堂）
+
+- `Class11_Homework.ipynb` — 规模分组、规模策略检验、CAPM 调整、Fama–MacBeth、1 月效应、稳健性（42 个代码格，8 张图）
+
+## Class 12 · 价值效应（复现课堂）
+
+- `Class12_Homework.ipynb` — E/P 指标、剔除最小 30% 市值、价值组合构建与稳健性（44 个代码格，2 张图）
+- 数据：`datasets/EP_individual_mon2024.csv`（教师仓库 2024 版，覆盖至 2024-09；2025 版未下发，故样本略短于课堂），约 95 MB，不入库
+
+## Class 13 · Fama–French 三因子（复现课堂）
+
+- `Class13_Homework.ipynb` — 规模 × 价值 2×3 分组、SMB/HML 因子构建（34 个代码格，3 张图）
+- 数据：`datasets/EP_individual_mon2024.csv` 同上
+
+## 数据文件（小文件入库，大文件 .gitignore）
+
+- `datasets/factors_3f.csv` — 月度三因子
+- `datasets/FF3_daily2024.RDS` — 日度三因子（2024 版；Class 14 用）
+- `datasets/EP_individual_mon2024.csv` / `TRD_Mnth199012-202512.csv` / `cross_section2023.csv` — 大文件不入库
