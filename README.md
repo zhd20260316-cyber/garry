@@ -64,6 +64,11 @@
 - `Class13_Homework.ipynb` — 规模 × 价值 2×3 分组、SMB/HML 因子构建（34 个代码格，3 张图）
 - 数据：`datasets/EP_individual_mon2024.csv` 同上
 
+## Class 14 · 市场异象（复现课堂，部分）
+
+- `Class14_Homework.ipynb` — 数据准备（TRD/EP/MKT 合并、分组）+ 动量效应 MOM(1-12) 十分组（等权/市值加权）与累计净值图（15 个代码格，1 张图）
+- 说明：课堂的 MAX（最大日收益）异象小节需要 `ret_day2025.feather`（个股日度收益，课程未下发），因此「二、MAX 异象」「三、MAX 策略检验」「五、MAX 与 STR 对比」小节未包含；已补齐这两个 helper 函数定义，其余与课堂一致
+
 ## 数据文件（小文件入库，大文件 .gitignore）
 
 - `datasets/factors_3f.csv` — 月度三因子
